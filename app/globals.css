@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 247 247 245;
+  --surface: 255 255 255;
+  --surface-2: 241 241 238;
+  --border: 227 227 223;
+  --text: 27 27 26;
+  --text-muted: 107 107 102;
+  --accent: 58 92 255;
+  --accent-soft: 229 235 255;
+  --danger: 196 58 58;
+  --success: 44 138 79;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: 18 18 20;
+    --surface: 28 28 32;
+    --surface-2: 37 37 42;
+    --border: 51 51 58;
+    --text: 236 236 236;
+    --text-muted: 155 155 161;
+    --accent: 122 147 255;
+    --accent-soft: 37 48 90;
+  }
+}
+
+html, body {
+  background: rgb(var(--bg));
+  color: rgb(var(--text));
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+/* Toast (used for ephemeral confirmations) */
+.toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgb(var(--text));
+  color: rgb(var(--bg));
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-size: 13px;
+  z-index: 100;
+  box-shadow: 0 6px 24px rgba(0,0,0,.18);
+}

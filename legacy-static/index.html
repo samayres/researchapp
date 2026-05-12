@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research Lab — UX Research App</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#128300;</text></svg>" />
+  <!-- jsPDF for PDF export (loaded once, used by export.js) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">◎</span>
+      <span class="brand-name">Research Lab</span>
+    </div>
+    <nav class="topnav">
+      <a href="#/menu" data-route="menu">Menu</a>
+      <a href="#/clients" data-route="clients">Clients</a>
+      <a href="#/about" data-route="about">About</a>
+    </nav>
+  </header>
+
+  <main id="app" class="app"></main>
+
+  <footer class="footer">
+    <span>Research Lab · static UX research toolkit</span>
+    <span id="active-client-chip" class="chip hidden"></span>
+  </footer>
+
+  <!-- Test modules (registered into window.__tests by each script) -->
+  <script src="./js/tests/sus.js"></script>
+  <script src="./js/tests/five-second.js"></script>
+  <script src="./js/tests/preference.js"></script>
+
+  <!-- Core app -->
+  <script src="./js/store.js"></script>
+  <script src="./js/ui.js"></script>
+  <script src="./js/export.js"></script>
+  <script src="./js/clients.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
